@@ -1,3 +1,6 @@
+# environments variables
+../.env
+
 # phpstorm project files
 .idea
 
