@@ -14,7 +14,7 @@ $config = [
     'components' => [
         'request' => [
             // !!! insert a secret key in the following (if it is empty) - this is required by cookie validation
-            'cookieValidationKey' => 'B4j15lUXXIYgFhzb_huhZvdsXh0V5dd0',
+            'cookieValidationKey' => 'i8FDcfhvRDRVps3Q0KWY_XHFXuWJgKbU',
         ],
         'cache' => [
             'class' => 'yii\caching\FileCache',
@@ -42,14 +42,14 @@ $config = [
             ],
         ],
         'db' => $db,
-
+        /*
         'urlManager' => [
             'enablePrettyUrl' => true,
             'showScriptName' => false,
             'rules' => [
             ],
         ],
-
+        */
     ],
     'params' => $params,
 ];
